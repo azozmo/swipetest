@@ -1,0 +1,170 @@
+{
+  "logo": {
+    "title": "سريع، فعال وإنتاجية"
+  },
+  "RegisterForm": {
+    "labels": {
+      "name": "الاسم",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "role": "الدور",
+      "status": "الحالة"
+    },
+    "placeholders": {
+      "name": "أدخل اسمك",
+      "phone": "أدخل رقم هاتفك",
+      "email": "أدخل بريدك الإلكتروني",
+      "password": "أدخل كلمة المرور الخاصة بك",
+      "role": "اختر دورك",
+      "status": "اختر حالتك"
+    },
+    "options": {
+      "role": {
+        "admin": "مسؤول",
+        "user": "مستخدم"
+      },
+      "status": {
+        "active": "نشط",
+        "inactive": "غير نشط"
+      }
+    },
+    "errors": {
+      "nameMin": "الاسم يجب أن يحتوي على حرفين على الأقل",
+      "emailInvalid": "البريد الإلكتروني غير صالح",
+      "passwordMin": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+      "phoneMin": "رقم الهاتف يجب أن يكون 10 أرقام على الأقل",
+      "roleRequired": "الرجاء اختيار الدور",
+      "statusRequired": "الرجاء اختيار الحالة"
+    },
+    "createAccount": "إنشاء حساب",
+    "haveAccount": "هل لديك حساب بالفعل؟",
+    "login": "تسجيل الدخول",
+    "submitting": "جاري الانشاء",
+    "register_access": "سجل للوصول إلى ميزات حصرية ومحتوى مخصص."
+  },
+  "LoginForm": {
+    "labels": {
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور"
+    },
+    "placeholders": {
+      "email": "أدخل بريدك الإلكتروني",
+      "password": "أدخل كلمة المرور الخاصة بك"
+    },
+    "errors": {
+      "emailInvalid": "البريد الإلكتروني غير صالح",
+      "passwordMin": "كلمة المرور يجب أن تكون 8 أحرف على الأقل"
+    },
+    "errorLogin": "البريد الإلكتروني/كلمة المرور غير صحيحة",
+    "forgetPassword": "نسيت كلمة المرور؟",
+    "loginSuccess": "تم تسجيل الدخول بنجاح",
+    "createAccount": "إنشاء حساب",
+    "noAccount": "ليس لديك حساب؟",
+    "haveAccount": "هل لديك حساب بالفعل؟",
+    "login": "تسجيل الدخول",
+    "submitting": "جاري الدخول",
+    "register_access": "أدخل بيانات اعتمادك للوصول إلى حسابك"
+  },
+  "OtpForm": {
+    "check_security": "تحقق من رمز الأمان",
+    "enter_code": "أدخل الرمز المكون من 6 أرقام المرسل إلى بريدك الإلكتروني",
+    "resend": "إعادة إرسال الرمز",
+    "verify": "تحقق",
+    "emailRequired": "الايميل مطلوب",
+    "emailProvided": "لا يوجد ايميل",
+    "resendFailed": "فشل ارسال الكود",
+    "submitting": "جاري التحقق...",
+    "somethingWentWrong": "حدث خطأ ما",
+    "errors": {
+      "otpInvalid": "رمز التحقق غير صالح"
+    }
+  },
+  "forgetPassword": {
+    "forgetPasswordtitle": "نسيت كلمة المرور",
+    "enterEmail": "أدخل عنوان البريد الإلكتروني المرتبط بحسابك",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "sendCode": "إرسال الرمز",
+    "submitting": "جاري الارسال",
+    "errors": {
+      "emailInvalid": "البريد الإلكتروني غير صالح"
+    }
+  },
+  "ResetPassword": {
+    "resetPassword": "تعيين كلمة مرور جديدة",
+    "enterEmail": "أدخل عنوان البريد الإلكتروني المرتبط بحسابك",
+    "newPassword": "كلمة مرور جديدة",
+    "newPasswordPlaceholder": "أدخل كلمة مرورك الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "confirmPasswordPlaceholder": "أعد كتابة كلمة مرورك الجديدة",
+    "resetPasswordBtn": "إعادة تعيين كلمة المرور",
+    "rememberPassword": "تذكر كلمة مرورك",
+    "login": "تسجيل الدخول",
+    "submitting": "جاري الارسال",
+    "errors": {
+      "passwordMin": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+      "passwordsMustMatch": "يجب أن تتطابق كلمتا المرور"
+    }
+  },
+  "Profile": {
+    "personal": "الملف الشخصي",
+    "manage": "قم باداة ملفك الشخصي",
+    "peronalInfo": "المعلومات الشخصية",
+    "name": "الاسم",
+    "password": "كلمة المرور",
+    "email": "البريد الإلكتروني",
+    "role": "الدور",
+    "phone": "رقم الهاتف",
+    "removeAccount": "حذف الحساب",
+    "removing": "جاري الحذف",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "editing": "جاري التعديل...",
+    "somethingWentWrong": "حدث خطأ ما",
+    "editProfile": "تعديل الملف الشخصي",
+    "editProfileDesc": "قم بتحديث ملفك الشخصي لإدارة حسابك.",
+    "update": "تحديث",
+    "deleteProfile": "حذف الملف الشخصي",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف ملفك الشخصي ,",
+    "errors": {
+      "nameMin": "الاسم يجب أن يحتوي على حرفين على الأقل",
+      "emailInvalid": "البريد الإلكتروني غير صالح",
+      "phoneMin": "رقم الهاتف يجب أن يكون 10 أرقام على الأقل",
+      "passwordMin": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+      "roleRequired": "الرجاء اختيار الدور",
+      "statusRequired": "الرجاء اختيار الحالة"
+    },
+    "labels": {
+      "name": "الاسم",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني",
+      "role": "الدور",
+      "status": "الحالة"
+    },
+    "placeholders": {
+      "name": "أدخل اسمك",
+      "phone": "أدخل رقم هاتفك",
+      "email": "أدخل بريدك الإلكتروني",
+      "role": "اختر دورك",
+      "status": "اختر حالتك"
+    },
+    "options": {
+      "role": {
+        "admin": "مسؤول",
+        "user": "مستخدم"
+      },
+      "status": {
+        "active": "نشط",
+        "inactive": "غير نشط"
+      }
+    },
+    "changePassword": "تغيير كلمة المرور",
+    "changePasswordDesc": "قم بتغيير كلمة المرور الخاصة بك للحفاظ على أمان حسابك.",
+    "currentPassword": "كلمة المرور الحالية",
+    "currentPasswordPlaceholder": "أدخل كلمة المرور الحالية الخاصة بك",
+    "newPassword": "كلمة مرور جديدة",
+    "newPasswordPlaceholder": "أدخل كلمة المرور الجديدة الخاصة بك",
+    "logout": "تسجيل الخروج"
+  }
+}

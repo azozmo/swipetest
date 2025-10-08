@@ -1,0 +1,169 @@
+{
+  "logo": {
+    "title": "Fast, efficient, and productive"
+  },
+  "RegisterForm": {
+    "labels": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "password": "Password",
+      "role": "Role",
+      "status": "Status"
+    },
+    "placeholders": {
+      "name": "Enter your name",
+      "phone": "Enter your phone number",
+      "email": "Enter your email",
+      "password": "Enter your password",
+      "role": "Select your role",
+      "status": "Select your status"
+    },
+    "options": {
+      "role": {
+        "admin": "Admin",
+        "user": "User"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      }
+    },
+    "errors": {
+      "nameMin": "The name must be at least 2 characters long",
+      "emailInvalid": "Invalid email address",
+      "passwordMin": "Password must be at least 8 characters long",
+      "phoneMin": "Phone number must be at least 10 digits long",
+      "roleRequired": "Role is required",
+      "statusRequired": "Status is required"
+    },
+    "createAccount": "Create Account",
+    "haveAccount": "Do you have an account?",
+    "login": "Login",
+    "submitting": "Submitting...",
+    "register_access": "Sign up to access exclusive features and personalized content."
+  },
+  "LoginForm": {
+    "labels": {
+      "email": "Email",
+      "password": "Password"
+    },
+    "placeholders": {
+      "email": "Enter your email",
+      "password": "Enter your password"
+    },
+    "errors": {
+      "emailInvalid": "Invalid email address",
+      "passwordMin": "Password must be at least 8 characters long"
+    },
+    "errorLogin": "Email/Password is incorrect",
+    "forgetPassword": "Forget Password?",
+    "loginSuccess": "Login successful",
+    "createAccount": "Create Account",
+    "noAccount": "Do not have an account?",
+    "login": "Login",
+    "submitting": "Submitting...",
+    "register_access": "Enter your credentials to access your account"
+  },
+  "OtpForm": {
+    "check_security": "Check the security code",
+    "enter_code": "Enter the 6-digit code sent to your email",
+    "resend": "Resend Code",
+    "verify": "Verify",
+    "emailRequired": "Email is required",
+    "resendFailed": "Resend code failed",
+    "somethingWentWrong": "Something went wrong",
+    "emailProvided": "Provide an email",
+    "submitting": "Submitting...",
+    "errors": {
+      "otpInvalid": "Invalid OTP code"
+    }
+  },
+  "forgetPassword": {
+    "forgetPasswordtitle": "Forget Password",
+    "enterEmail": "Enter the email address associated with your account",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "sendCode": "Send Code",
+    "submitting": "Submitting...",
+    "errors": {
+      "emailInvalid": "Invalid email address"
+    }
+  },
+  "ResetPassword": {
+    "resetPassword": "Reset Password",
+    "enterEmail": "Enter the email address associated with your account",
+    "newPassword": "New password",
+    "newPasswordPlaceholder": "Enter new password",
+    "confirmPassword": "Confirm password",
+    "confirmPasswordPlaceholder": "Re-enter new password",
+    "resetPasswordBtn": "Reset Password",
+    "rememberPassword": "Remember your password",
+    "login": "Login",
+    "submitting": "Submitting...",
+    "errors": {
+      "passwordMin": "Password must be at least 8 characters long",
+      "passwordsMustMatch": "Passwords must match"
+    }
+  },
+  "Profile": {
+    "personal": "Profile",
+    "manage": "Complete your profile",
+    "peronalInfo": "Peronal Info",
+    "name": "Name",
+    "password": "Password",
+    "email": "Email",
+    "role": "Role",
+    "phone": "Phone",
+    "removeAccount": "Delete account",
+    "removing": "Deleting...",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "editing": "Editing",
+    "somethingWentWrong": "Something went wrong",
+    "editProfile": "Update Profile",
+    "editProfileDesc": "Update your profile to manage your account.",
+    "update": "Update",
+    "deleteProfile": "Delete Profile",
+    "confirmDelete": "Are you sure you want to delete you profile, ",
+    "errors": {
+      "nameMin": "The name must be at least 2 characters long",
+      "emailInvalid": "Invalid email address",
+      "phoneMin": "Phone number must be at least 10 digits long",
+      "passwordMin": "Password must be at least 8 characters long",
+      "roleRequired": "Role is required",
+      "statusRequired": "Status is required"
+    },
+    "labels": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status"
+    },
+    "placeholders": {
+      "name": "Enter your name",
+      "phone": "Enter your phone number",
+      "email": "Enter your email",
+      "role": "Select your role",
+      "status": "Select your status"
+    },
+    "options": {
+      "role": {
+        "admin": "Admin",
+        "user": "User"
+      },
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive"
+      }
+    },
+    "changePassword": "Change Password",
+    "changePasswordDesc": "Change your password to keep your account secure.",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Enter your current password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter your new password",
+    "logout": "Logout"
+  }
+}
